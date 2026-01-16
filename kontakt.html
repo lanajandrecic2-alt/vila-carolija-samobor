@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Vila Odmor Klake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Vila Čarolija</div>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="o-nama.html">O nama</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Kontaktirajte nas</h1>
+        <div class="kontakt-sadrzaj">
+            <div class="kontakt-tekst">
+                <p>Imate li pitanja ili želite rezervirati svoj termin u našoj oazi opuštanja?</p>
+                <ul>
+                    <li><strong>Adresa:</strong>  10430 Samobor</li>
+                    <li><strong>E-mail:</strong> info@vila-čarolija-samobor.hr</li>
+                    <li><strong>Telefon:</strong> +385 91 123 4567</li>
+                </ul>
+            </div>
+
+            <form class="kontakt-forma">
+                <div class="input-grupa">
+                    <label for="ime">Ime i prezime</label>
+                    <input type="text" id="ime" name="ime" placeholder="Vaše ime..." required>
+                </div>
+                
+                <div class="input-grupa">
+                    <label for="email">E-mail adresa</label>
+                    <input type="email" id="email" name="email" placeholder="vaš@email.com" required>
+                </div>
+
+                <div class="input-grupa">
+                    <label for="poruka">Vaša poruka</label>
+                    <textarea id="poruka" name="poruka" rows="5" placeholder="Kako vam možemo pomoći?"></textarea>
+                </div>
+
+                <button type="submit" class="btn">Pošalji upit</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vila Čarolija. Sva prava pridržana.</p>
+    </footer>
+
+</body>
+</html>
